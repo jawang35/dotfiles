@@ -7,12 +7,13 @@
     "type": "command",
     "command": "input=$(cat); echo \"$(echo \"$input\" | jq -r '.model.display_name')\""
   },
+  "enabledPlugins": {
+    "slack@claude-plugins-official": true
+  },
   "alwaysThinkingEnabled": true,
   "effortLevel": "medium",
   "tui": "default",
   "disableAutoMode": "disable",
-  "agentPushNotifEnabled": true,
-  "enabledPlugins": {
-    "slack@claude-plugins-official": true
-  }
+  "switchModelsOnFlag": true,
+  "agentPushNotifEnabled": true
 }
